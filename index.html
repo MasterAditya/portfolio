@@ -205,7 +205,7 @@
                 <div className="relative shrink-0 group">
                   <img src="profile.jpg" alt="Aditya Sharma" className="w-20 h-20 sm:w-24 sm:h-24 rounded-xl object-cover border border-zinc-800" onError={(e) => { e.currentTarget.style.display = "none"; e.currentTarget.nextSibling.style.display = "grid"; }} />
                   <div style={{display:"none"}} className="w-20 h-20 sm:w-24 sm:h-24 rounded-xl border border-zinc-800 bg-zinc-900 text-emerald-400 place-items-center mono text-xl">AS</div>
-                  <div aria-hidden="true" className="absolute -bottom-1 -right-1 h-3.5 w-3.5 rounded-full bg-emerald-500 border-2 border-[#09090B] opacity-0 transition-opacity duration-200 group-hover:opacity-100"></div>
+                  <div aria-hidden="true" className="absolute -bottom-1 -right-1 h-3.5 w-3.5 rounded-full bg-emerald-500 border-2 border-[#09090B] soft-pulse"></div>
                 </div>
                 <div className="space-y-3 flex-1">
                   <div className="space-y-1">
@@ -217,7 +217,7 @@
                   <div className="pt-1.5">
                     <span className="text-[10px] text-zinc-500 font-bold block uppercase tracking-wider mb-2 mono">Building:</span>
                     <ul className="grid grid-cols-1 md:grid-cols-3 gap-2 text-xs text-zinc-300">
-                      {["Backend & API Systems", "Applied AI / ML", "Document & Data Intelligence"].map(x => <li key={x} className="flex items-center gap-2 px-3 py-2 rounded-lg border border-zinc-900 bg-zinc-950/50"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500"></span><span className="text-[11px] font-medium">{x}</span></li>)}
+                      {["Backend & API Systems", "Applied AI / ML", "Document & Data Intelligence"].map(x => <li key={x} className="flex items-center gap-2 px-3 py-2 rounded-lg border border-zinc-900 bg-zinc-950/50 transition-all hover:border-emerald-500/50 hover:bg-emerald-500/5 hover:text-emerald-300 group"><span className="w-1.5 h-1.5 rounded-full bg-zinc-700 transition-all duration-200 group-hover:bg-emerald-500 group-hover:shadow-[0_0_8px_rgba(16,185,129,0.8)]"></span><span className="text-[11px] font-medium transition-colors group-hover:text-emerald-300">{x}</span></li>)}
                     </ul>
                   </div>
                 </div>
@@ -320,13 +320,13 @@
             </section>
 
             <section id="inventory" className="space-y-4 !mt-8 sm:!mt-10 pt-5 border-t border-zinc-900">
-              <div><h2 className="text-[10px] font-semibold uppercase tracking-widest text-zinc-500 mono flex items-center gap-2"><i data-lucide="server" className="w-3 h-3"></i> Technical Inventory</h2></div>
+              <div><h2 className="text-[10px] font-semibold uppercase tracking-widest text-zinc-500 mono flex items-center gap-2"><i data-lucide="server" className="w-3 h-3 text-emerald-500"></i> Technical Inventory</h2></div>
               <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5">
                 {[
-                  ["Backend", "cpu", ["Python","FastAPI","REST APIs","AsyncIO"]],
-                  ["Databases", "database", ["PostgreSQL","Redis","Neo4j","PostGIS","ChromaDB"]],
-                  ["AI & ML", "activity", ["Scikit-Learn","TensorFlow","PyTorch","spaCy","NLP"]],
-                  ["Infrastructure", "layers", ["Docker","Git","Linux"]],
+                  ["Backend", "cpu", ["Python","FastAPI","REST APIs"]],
+                  ["Databases", "database", ["PostgreSQL","Redis","Neo4j"]],
+                  ["AI & ML", "activity", ["Scikit-Learn","TensorFlow","spaCy"]],
+                  ["Infrastructure", "layers", ["Docker","Git"]],
                   ["Frontend", "layout", ["React","JavaScript","Tailwind CSS"]]
                 ].map(([name,icon,items]) => <div key={name} className="border border-zinc-900/60 p-3 rounded-lg space-y-1.5 transition-colors group"><div className="flex items-center gap-1.5"><i data-lucide={icon} className="w-3 h-3 text-zinc-600 group-hover:text-zinc-400"></i><span className="text-[9px] font-semibold text-zinc-400">{name}</span></div><div className="space-y-0.5">{items.map(t => <span key={t} className="block text-[9px] text-zinc-600 mono">{t}</span>)}</div></div>)}
               </div>
