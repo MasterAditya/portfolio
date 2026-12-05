@@ -1,6 +1,6 @@
 # Aditya Sharma - Developer Portfolio
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Now-10b981?style=for-the-badge&logo=vercel)](https://portfolio-five-orcin-35.vercel.app)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Now-10b981?style=for-the-badge&logo=vercel)](https://aditya-sharma-dev.vercel.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-MasterAditya-181717?style=for-the-badge&logo=github)](https://github.com/MasterAditya)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya_Sharma-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ursadityasharma)
 
@@ -9,7 +9,7 @@ Developer building backend services and applied AI applications across
 document intelligence, recommendation systems, NLP, and geospatial
 platforms.
 
-**Live site:** https://portfolio-five-orcin-35.vercel.app
+**Live site:** https://aditya-sharma-dev.vercel.app/
 
 ## About the Portfolio
 
