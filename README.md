@@ -45,8 +45,7 @@ applied AI applications.
     demonstrating project workflows and implementation concepts.
 -   **Technical Inventory:** Overview of backend, database, AI/ML,
     infrastructure, and frontend technologies.
--   **Contact & Resume:** Direct access to professional profiles and
-    resume.
+-   **Contact:** Direct access to professional profiles.
 
 ## Technology Stack
 
@@ -96,8 +95,6 @@ required.
 -   **LinkedIn:** [Aditya
     Sharma](https://linkedin.com/in/ursadityasharma)
 -   **Email:** aditya.828777@gmail.com
--   **Resume:** [View
-    Resume](https://drive.google.com/file/d/1axGSIGVbCZbtj78pQUXUtli7nii8caux/view?usp=sharing)
 
 ------------------------------------------------------------------------
 
