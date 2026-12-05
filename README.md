@@ -1,105 +1,91 @@
-# Aditya Sharma --- Developer Portfolio
+# Aditya Sharma - Developer Portfolio
 
-A personal developer portfolio showcasing my work in **Backend
-Engineering, Applied AI/ML, and Software Development**.
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Now-10b981?style=for-the-badge&logo=vercel)](https://portfolio-five-orcin-35.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-MasterAditya-181717?style=for-the-badge&logo=github)](https://github.com/MasterAditya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Aditya_Sharma-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/ursadityasharma)
 
-The portfolio highlights selected projects, their technical workflows,
-system architecture, and the technologies used to build them.
+Personal portfolio of **Aditya Sharma**, a Backend and AI Systems
+Developer building backend services and applied AI applications across
+document intelligence, recommendation systems, NLP, and geospatial
+platforms.
 
-## Overview
+**Live site:** https://portfolio-five-orcin-35.vercel.app
 
-This portfolio provides an overview of my engineering interests and
-practical development work, with an emphasis on backend systems and
-applied AI applications.
+## About the Portfolio
+
+This responsive single-page portfolio presents my technical focus,
+featured engineering projects, and interactive system workflows.
+
+### Highlights
+
+- Backend and API engineering with Python and FastAPI
+- Applied AI, NLP, document intelligence, and recommendation systems
+- Interactive project pipeline and architecture walkthroughs
+- Responsive dark interface built with React and Tailwind CSS
+- Direct links to project repositories and professional profiles
 
 ## Featured Projects
 
-  ------------------------------------------------------------------------------------------------------------------
-  Project                 Description             Repository
-  ----------------------- ----------------------- ------------------------------------------------------------------
-  SmartCart-AI            Hybrid e-commerce       [View Repository](https://github.com/MasterAditya/smart-cart-ai)
-                          product recommendation  
-                          engine                  
-
-  Flokka                  Document intelligence   [View Repository](https://github.com/MasterAditya/flokka)
-                          and semantic            
-                          question-answering      
-                          application             
-
-  InsightLens Backend     Document processing and [View
-                          knowledge graph         Repository](https://github.com/MasterAditya/insightlens-backend)
-                          extraction              
-
-  Rural Logistics         Hinglish NLP, incident  [View Repository](https://github.com/MasterAditya/rlis-punjab)
-  Intelligence System     classification, and     
-                          geospatial intelligence 
-  ------------------------------------------------------------------------------------------------------------------
-
-## Key Features
-
--   **Developer Profile:** Introduction, technical focus, and core
-    capabilities.
--   **Featured Projects:** Selected engineering projects with
-    descriptions and repository links.
--   **System Deep Dive:** Interactive pipeline visualizations
-    demonstrating project workflows and implementation concepts.
--   **Technical Inventory:** Overview of backend, database, AI/ML,
-    infrastructure, and frontend technologies.
--   **Contact:** Direct access to professional profiles.
+| Project | Focus | Technologies | Repository |
+|---|---|---|---|
+| **SmartCart-AI** | Hybrid e-commerce product recommendation engine | Python, FastAPI, React, PostgreSQL, Scikit-Learn | [Repository](https://github.com/MasterAditya/smart-cart-ai) |
+| **Flokka** | Document ingestion, embeddings, and semantic Q&A | FastAPI, React, ChromaDB, Sentence Transformers | [Repository](https://github.com/MasterAditya/flokka) |
+| **InsightLens Backend** | Entity extraction and knowledge graph generation | Python, FastAPI, spaCy, Neo4j, Docker | [Repository](https://github.com/MasterAditya/insightlens-backend) |
+| **Rural Logistics Intelligence System** | Hinglish NLP, incident classification, and GIS | Python, FastAPI, PostgreSQL, PostGIS, React | [Repository](https://github.com/MasterAditya/rlis-punjab) |
 
 ## Technology Stack
 
-  Category         Technologies
-  ---------------- ---------------------------------------------
-  Frontend         React, JavaScript, Tailwind CSS
-  Backend          Python, FastAPI
-  Databases        PostgreSQL, Redis, Neo4j, ChromaDB, PostGIS
-  AI / ML          Scikit-learn, TensorFlow, PyTorch, spaCy
-  Infrastructure   Docker, Git, Linux
+### Portfolio
 
-### Website Implementation
+| Frontend | Styling | Runtime |
+|---|---|---|
+| HTML5, React 18 | Tailwind CSS | Babel Standalone |
 
-The portfolio uses:
+Additional tools: Lucide Icons and Google Fonts.
 
--   HTML5 and CSS
--   React 18
--   Tailwind CSS
--   Babel Standalone
--   Lucide Icons
--   Google Fonts
+### Engineering
+
+| Area | Technologies |
+|---|---|
+| Backend | Python, FastAPI |
+| Databases | PostgreSQL, Redis, Neo4j, ChromaDB, PostGIS |
+| AI / ML | Scikit-Learn, TensorFlow, PyTorch, spaCy |
+| Infrastructure | Docker, Git, Linux |
 
 ## Run Locally
 
-1.  Clone the repository:
+Prerequisites: a modern web browser and an internet connection for the
+CDN-hosted React, Tailwind, Babel, fonts, and icons.
 
-    ``` bash
-    git clone https://github.com/MasterAditya/YOUR-PORTFOLIO-REPO.git
-    ```
+```bash
+git clone https://github.com/MasterAditya/portfolio.git
+cd portfolio
+```
 
-2.  Navigate into the project directory:
+Open `index.html` directly in a browser, or serve the directory locally:
 
-    ``` bash
-    cd YOUR-PORTFOLIO-REPO
-    ```
+```bash
+python3 -m http.server 4173
+```
 
-3.  Ensure `index.html` and `profile.jpg` are in the same directory.
+Then visit `http://localhost:4173`.
 
-4.  Open `index.html` in your browser.
+## Repository Structure
 
-The website uses CDN-hosted dependencies, so an internet connection is
-required.
+```text
+.
+|-- index.html          # Portfolio application
+|-- profile.jpg         # Profile image
+|-- vercel.json         # Vercel deployment configuration
+`-- README.md           # Project documentation
+```
 
-## Connect With Me
+## Contact
 
--   **GitHub:** [MasterAditya](https://github.com/MasterAditya)
--   **LinkedIn:** [Aditya
-    Sharma](https://linkedin.com/in/ursadityasharma)
--   **Email:** aditya.828777@gmail.com
+- **GitHub:** [@MasterAditya](https://github.com/MasterAditya)
+- **LinkedIn:** [Aditya Sharma](https://linkedin.com/in/ursadityasharma)
+- **Email:** [aditya.828777@gmail.com](mailto:aditya.828777@gmail.com)
 
-------------------------------------------------------------------------
+---
 
-*Built to showcase practical engineering work, system thinking, and
-applied AI development.*
-
-**Aditya Sharma**\
-Backend & AI Systems Developer
+**Aditya Sharma** - Backend & AI Systems Developer
